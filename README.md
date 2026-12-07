@@ -90,11 +90,13 @@ As capturas de tela das páginas do dashboard estão disponíveis na pasta `imag
 
 **Análise de Vendas**
 
-![Dashboard de Vendas](imagens/dashboard-vendas.png)
+<img width="1919" height="1144" alt="dashboard-logistica png" src="https://github.com/user-attachments/assets/fd46516f-a805-4cd5-8826-9905090025f0" />
+
 
 **Análise de Logística**
 
-![Dashboard de Logística](imagens/dashboard-logistica.png)
+<img width="1919" height="1199" alt="dashboard-vendas png" src="https://github.com/user-attachments/assets/7a0eaca5-ed37-4e13-899d-048527a8f2b9" />
+
 
 ## Fonte dos dados
 
